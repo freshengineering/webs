@@ -2039,3 +2039,90 @@ details.faq-item summary:hover h3 {
         --br-gap: 9px;
     }
 }
+
+/* Homepage projects: intro and roles */
+.section-header.is-split .section-lead {
+    flex: 1 1 100%;
+    max-width: 62ch;
+    margin: 0;
+    color: var(--slate);
+    font-size: 1.1rem;
+}
+
+@media (min-width: 900px) {
+    .section-header.is-split .section-lead {
+        margin-left: calc(180px + 4rem);
+    }
+}
+
+.projects-roles {
+    margin-top: 2rem;
+    max-width: 70ch;
+    color: var(--slate);
+    font-size: 0.95rem;
+}
+
+/* Quote form: reply note */
+.contact-promise {
+    margin-top: 1.5rem;
+    padding: 0.9rem 1.1rem;
+    border-left: 3px solid var(--cyan);
+    background: var(--paper);
+    color: var(--ink);
+    font-size: 1.02rem;
+    line-height: 1.5;
+}
+
+/* Testimonials (block is commented out until reviews are in) */
+.testimonials-section {
+    background: var(--paper);
+}
+
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+}
+
+.testimonial {
+    margin: 0;
+    padding: 1.75rem;
+    background: var(--white);
+    border: 1px solid var(--rule-soft);
+    border-radius: var(--radius);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1.25rem;
+}
+
+.testimonial blockquote {
+    margin: 0;
+}
+
+.testimonial blockquote p {
+    color: var(--ink);
+    font-size: 1.05rem;
+    line-height: 1.6;
+}
+
+.testimonial figcaption {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+    font-size: 0.95rem;
+}
+
+.testimonial-name {
+    color: var(--ink);
+    font-weight: 600;
+}
+
+.testimonial-org {
+    color: var(--slate);
+}
+
+.testimonials-source {
+    margin-top: 1.5rem;
+    font-size: 0.95rem;
+}
