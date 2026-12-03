@@ -2126,3 +2126,18 @@ details.faq-item summary:hover h3 {
     margin-top: 1.5rem;
     font-size: 0.95rem;
 }
+
+/* Form field hint and guide byline */
+.form-hint {
+    margin: 0.4rem 0 0;
+    font-size: 0.85rem;
+    line-height: 1.45;
+    color: var(--slate);
+}
+.form-hint a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+.form-hint a:hover { color: var(--ink); }
+.guide-byline,
+.about-text p.guide-byline {
+    font-size: 0.9rem;
+    color: var(--slate);
+}
