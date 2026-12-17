@@ -14,7 +14,7 @@ document.addEventListener('DOMContentLoaded', () => {
             spans.forEach(span => span.classList.toggle('active'));
             // Move keyboard focus into the menu when it opens
             if (navLinks.classList.contains('active')) {
-                const first = navLinks.querySelector('a');
+                const first = navLinks.querySelector('a, button');
                 if (first) first.focus({ preventScroll: true });
             }
         });
@@ -30,6 +30,34 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         }
     };
+
+    // Services dropdown (desktop panel, mobile accordion)
+    const navGroup = document.querySelector('.nav-group');
+    const navGroupBtn = navGroup ? navGroup.querySelector('.nav-group-btn') : null;
+    const setNavGroup = (open) => {
+        if (!navGroup) return;
+        navGroup.classList.toggle('is-open', open);
+        navGroupBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    };
+    if (navGroupBtn) {
+        navGroupBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            setNavGroup(!navGroup.classList.contains('is-open'));
+        });
+        navGroup.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && navGroup.classList.contains('is-open')) {
+                e.stopPropagation();
+                setNavGroup(false);
+                navGroupBtn.focus();
+            }
+        });
+        navGroup.addEventListener('focusout', (e) => {
+            if (e.relatedTarget && !navGroup.contains(e.relatedTarget)) setNavGroup(false);
+        });
+        document.addEventListener('click', (e) => {
+            if (!navGroup.contains(e.target)) setNavGroup(false);
+        });
+    }
 
     // Close mobile menu when a nav link is clicked (CSS handles smooth scrolling)
     document.querySelectorAll('.nav-links a').forEach(link => {

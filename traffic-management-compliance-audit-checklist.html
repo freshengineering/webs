@@ -140,7 +140,7 @@
 
     <!-- Styles -->
     <link rel="preload" as="image" href="/images/project-mtew.webp" type="image/webp" fetchpriority="high">
-    <link rel="stylesheet" href="styles.css?v=32">
+    <link rel="stylesheet" href="styles.css?v=33">
     <link rel="preload" href="/fonts/jost-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="icon" href="favicon.ico" sizes="any">
     <link rel="icon" type="image/png" href="favicon.png">
@@ -158,7 +158,21 @@
                 <img src="fresh-logo.png" alt="Fresh Engineering" class="logo-img" width="391" height="220">
             </a>
             <nav class="nav-links" id="site-nav" aria-label="Main">
-                <a href="/#services">Services</a>
+                <div class="nav-group">
+                <button type="button" class="nav-group-btn" aria-expanded="false" aria-controls="nav-services">Services</button>
+                <div class="nav-group-panel" id="nav-services">
+                    <a href="/road-safety-audits.html">Road safety audits</a>
+                    <a href="/temporary-traffic-management-road-safety-audits.html">TTM road safety audits</a>
+                    <a href="/risk-assessments.html">Risk assessments</a>
+                    <a href="/compliance-audits.html">Compliance audits</a>
+                    <a href="/technical-advice.html">Technical advice</a>
+                    <a href="/traffic-management-plans.html">Traffic management plans</a>
+                    <a href="/traffic-impact-assessments.html">Traffic impact assessments</a>
+                    <a href="/car-parking-assessments.html">Car parking demand assessments</a>
+                    <a href="/tenders-project-delivery.html">Tenders &amp; project delivery</a>
+                    <a href="/#services" class="nav-group-all">All services</a>
+                </div>
+                </div>
                 <a href="/#projects">Projects</a>
                 <a href="/#guides">Guides</a>
                 <a href="/#about">About</a>
@@ -578,7 +592,7 @@
         <a href="#contact" class="mobile-cta-quote">Get a quote</a>
     </nav>
 
-    <script src="script.js?v=12"></script>
+    <script src="script.js?v=13"></script>
 </body>
 
 </html>

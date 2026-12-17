@@ -142,7 +142,7 @@
 
     <!-- Styles -->
     <link rel="preload" as="image" href="/images/project-nel.webp" type="image/webp" fetchpriority="high">
-    <link rel="stylesheet" href="styles.css?v=32">
+    <link rel="stylesheet" href="styles.css?v=33">
     <link rel="preload" href="/fonts/jost-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="icon" href="favicon.ico" sizes="any">
     <link rel="icon" type="image/png" href="favicon.png">
@@ -160,7 +160,21 @@
                 <img src="fresh-logo.png" alt="Fresh Engineering" class="logo-img" width="391" height="220">
             </a>
             <nav class="nav-links" id="site-nav" aria-label="Main">
-                <a href="/#services">Services</a>
+                <div class="nav-group">
+                <button type="button" class="nav-group-btn" aria-expanded="false" aria-controls="nav-services">Services</button>
+                <div class="nav-group-panel" id="nav-services">
+                    <a href="/road-safety-audits.html">Road safety audits</a>
+                    <a href="/temporary-traffic-management-road-safety-audits.html" aria-current="page">TTM road safety audits</a>
+                    <a href="/risk-assessments.html">Risk assessments</a>
+                    <a href="/compliance-audits.html">Compliance audits</a>
+                    <a href="/technical-advice.html">Technical advice</a>
+                    <a href="/traffic-management-plans.html">Traffic management plans</a>
+                    <a href="/traffic-impact-assessments.html">Traffic impact assessments</a>
+                    <a href="/car-parking-assessments.html">Car parking demand assessments</a>
+                    <a href="/tenders-project-delivery.html">Tenders &amp; project delivery</a>
+                    <a href="/#services" class="nav-group-all">All services</a>
+                </div>
+                </div>
                 <a href="/#projects">Projects</a>
                 <a href="/#guides">Guides</a>
                 <a href="/#about">About</a>
@@ -249,7 +263,7 @@
             <div class="service-content-block">
                 <h2>A road safety audit is not a compliance check</h2>
                 <p>A road safety audit asks whether the setup is safe, not whether it matches the drawings. A setup can match the approved TGS exactly and still leave a risk the drawings didn't foresee. DTP's road safety audit policy says so directly: an audit of a temporary traffic management setup "is not a check of a TTM set-up's compliance with relevant standards" (<a href="https://content.vic.gov.au/sites/default/files/2025-12/Road-Safety-Audit-Policy-2011-Amendment-1-Review-and-Signoff-Procedure-rev1.pdf" target="_blank" rel="noopener">DTP, December 2025</a>).</p>
-                <p>To check that the setup matches the approved TGS, permit and AGTTM, you need a <a href="compliance-audits.html">traffic management compliance audit</a>. Many projects need both, and we do both.</p>
+                <p>To check that the setup matches the approved TGS, permit and AGTTM, you need a <a href="compliance-audits.html">traffic management compliance audit</a>. Many projects need both, and we do both. To see what one checks, use our <a href="traffic-management-compliance-audit-checklist.html">compliance audit checklist</a>.</p>
             </div>
             <div class="service-content-block">
                 <h2>DTP sign-off for traffic management audits</h2>
@@ -342,6 +356,7 @@
                     <a href="compliance-audits.html">Compliance audits</a>
                     <a href="traffic-management-plans.html">Traffic management plans</a>
                     <a href="risk-assessments.html">Risk assessments</a>
+                    <a href="traffic-management-compliance-audit-checklist.html">Compliance audit checklist</a>
                 </div>
             </div>
         </div>
@@ -531,7 +546,7 @@
         <a href="#contact" class="mobile-cta-quote">Get a quote</a>
     </nav>
 
-    <script src="script.js?v=12"></script>
+    <script src="script.js?v=13"></script>
 </body>
 
 </html>
