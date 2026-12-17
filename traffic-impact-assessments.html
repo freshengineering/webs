@@ -127,7 +127,7 @@
       "name": "When does DTP get involved?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "DTP gets involved when a development needs a permit to create or change access to a road in a Transport Zone 2. That zone is used for main roads that DTP manages, and council refers these applications to DTP. Larger developments are also referred to DTP under Clause 66.02-11, including 60 or more dwellings or lots, large shops and offices, large places of assembly and new education centres, which include childcare centres. Where DTP is involved, we set the scope to suit it from the start."
+        "text": "DTP gets involved when a development needs a permit to create or change access to a road in a Transport Zone 2. That zone is used for main roads that DTP manages, and council refers these applications to DTP. Larger developments are also referred to the Head, Transport for Victoria (part of DTP) under Clause 66.02-11. That includes 60 or more dwellings or lots, new retail premises of 4,000 square metres or more, offices of 10,000 square metres or more, places of assembly with 400 or more seats or 600 square metres or more, and new education centres, which include childcare centres. Where DTP is involved, we set the scope to suit it from the start."
       }
     },
     {
@@ -160,7 +160,7 @@
 
     <!-- Styles -->
     <link rel="preload" as="image" href="/images/project-nel.webp" type="image/webp" fetchpriority="high">
-    <link rel="stylesheet" href="styles.css?v=30">
+    <link rel="stylesheet" href="styles.css?v=32">
     <link rel="preload" href="/fonts/jost-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="icon" href="favicon.ico" sizes="any">
     <link rel="icon" type="image/png" href="favicon.png">
@@ -177,7 +177,7 @@
             <a href="/" class="logo-link">
                 <img src="fresh-logo.png" alt="Fresh Engineering" class="logo-img" width="391" height="220">
             </a>
-            <nav class="nav-links">
+            <nav class="nav-links" id="site-nav" aria-label="Main">
                 <a href="/#services">Services</a>
                 <a href="/#projects">Projects</a>
                 <a href="/#guides">Guides</a>
@@ -189,7 +189,7 @@
                 <span class="header-phone-text">0492 930 492</span>
             </a>
             <a href="#contact" class="header-quote">Get a quote</a>
-            <button class="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+            <button class="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="site-nav">
                 <span></span>
                 <span></span>
                 <span></span>
@@ -278,7 +278,7 @@
                 </ul>
             </div>
             <div class="service-content-block">
-                <h2>What we need from you</h2>
+                <h2 id="what-we-need">What we need from you</h2>
                 <p>Send what you have. We'll tell you if anything is missing.</p>
                 <ul class="bullets">
                     <li>Site address</li>
@@ -288,6 +288,7 @@
                     <li>Any existing traffic counts or earlier traffic reports for the site</li>
                     <li>Council or DTP correspondence, such as pre-application advice or a request for further information</li>
                 </ul>
+                <p class="turnaround"><strong>Typical turnaround:</strong> usually two to three weeks once we have plans and surveys. New traffic counts add lead time.</p>
             </div>
             <div class="service-content-block">
                 <h2>What affects the cost of a traffic impact assessment</h2>
@@ -330,7 +331,7 @@
                     </details>
                     <details class="faq-item">
                         <summary><h3>When does DTP get involved?</h3></summary>
-                        <p>DTP gets involved when a development needs a permit to create or change access to a road in a Transport Zone 2. That zone is used for main roads that DTP manages, and council refers these applications to DTP. Larger developments are also referred to DTP under Clause 66.02-11, including 60 or more dwellings or lots, large shops and offices, large places of assembly and new education centres, which include childcare centres. Where DTP is involved, we set the scope to suit it from the start.</p>
+                        <p>DTP gets involved when a development needs a permit to create or change access to a road in a Transport Zone 2. That zone is used for main roads that DTP manages, and council refers these applications to DTP. Larger developments are also referred to the Head, Transport for Victoria (part of DTP) under Clause 66.02-11. That includes 60 or more dwellings or lots, new retail premises of 4,000 square metres or more, offices of 10,000 square metres or more, places of assembly with 400 or more seats or 600 square metres or more, and new education centres, which include childcare centres. Where DTP is involved, we set the scope to suit it from the start.</p>
                     </details>
                     <details class="faq-item">
                         <summary><h3>How much does a traffic impact assessment cost?</h3></summary>
@@ -397,7 +398,7 @@
         <div class="container">
             <div class="section-header">
                 <h2>Get a free quote</h2>
-                <p>Contact us for your traffic impact assessment requirements.</p>
+                <p>Send the plans and any council letter, and we&rsquo;ll quote a fixed fee. See <a href="#what-we-need">what we need from you</a>.</p>
             </div>
 
             <div class="contact-layout">
@@ -470,8 +471,12 @@
                             <div class="form-group">
                                 <label class="form-label" for="drawings_link">Link to drawings or plans (optional)</label>
                                 <input type="text" id="drawings_link" name="drawings_link" class="form-input" inputmode="url" autocomplete="off" aria-describedby="drawings-hint" placeholder="Google Drive, Dropbox or similar">
-                                <p class="form-hint" id="drawings-hint">Prefer email? Send plans directly to <a href="mailto:info@freshengineering.com.au">info@freshengineering.com.au</a>.</p>
+                                <p class="form-hint" id="drawings-hint">Include any council or DTP letter. Prefer email? Send plans directly to <a href="mailto:info@freshengineering.com.au">info@freshengineering.com.au</a>.</p>
                             </div>
+                        </div>
+                        <div class="form-group form-check">
+                            <input type="checkbox" id="council_rfi" name="council_rfi" value="Yes">
+                            <label for="council_rfi">I&rsquo;ve received a council or DTP request for further information</label>
                         </div>
                         <div class="form-group">
                             <label class="form-label" for="message">Message</label>
@@ -545,7 +550,7 @@
         <a href="#contact" class="mobile-cta-quote">Get a quote</a>
     </nav>
 
-    <script src="script.js?v=10"></script>
+    <script src="script.js?v=12"></script>
 </body>
 
 </html>

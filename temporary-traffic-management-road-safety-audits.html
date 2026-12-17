@@ -142,7 +142,7 @@
 
     <!-- Styles -->
     <link rel="preload" as="image" href="/images/project-nel.webp" type="image/webp" fetchpriority="high">
-    <link rel="stylesheet" href="styles.css?v=30">
+    <link rel="stylesheet" href="styles.css?v=32">
     <link rel="preload" href="/fonts/jost-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="icon" href="favicon.ico" sizes="any">
     <link rel="icon" type="image/png" href="favicon.png">
@@ -159,7 +159,7 @@
             <a href="/" class="logo-link">
                 <img src="fresh-logo.png" alt="Fresh Engineering" class="logo-img" width="391" height="220">
             </a>
-            <nav class="nav-links">
+            <nav class="nav-links" id="site-nav" aria-label="Main">
                 <a href="/#services">Services</a>
                 <a href="/#projects">Projects</a>
                 <a href="/#guides">Guides</a>
@@ -171,7 +171,7 @@
                 <span class="header-phone-text">0492 930 492</span>
             </a>
             <a href="#contact" class="header-quote">Get a quote</a>
-            <button class="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+            <button class="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="site-nav">
                 <span></span>
                 <span></span>
                 <span></span>
@@ -199,7 +199,7 @@
             <div class="service-layout">
                 <div class="service-intro about-text">
                     <h2>What is a road safety audit of temporary traffic management?</h2>
-                    <p>Works on live roads change how people drive, walk and ride through a site. A temporary traffic management (TTM) road safety audit, also called a traffic management road safety audit or roadworks road safety audit, is an independent review by accredited road safety auditors. It finds where someone could be killed or seriously injured passing through or working beside the site, and recommends ways to reduce that risk. The Austroads Guide to Road Safety Part 6 (2022) covers it as an audit type of its own.</p>
+                    <p>Works on live roads change how people drive, walk and ride through a site. A temporary traffic management (TTM) road safety audit, also called a traffic management road safety audit or roadworks road safety audit, is an independent review by accredited road safety auditors. It finds where someone could be killed or seriously injured passing through or working beside the site, and recommends ways to reduce that risk. The Austroads Guide to Road Safety Part 6 (2022) also covers traffic management at roadworks.</p>
                     <p>Our audits are led by an accredited Senior Road Safety Auditor. We're also DTP accredited for <a href="traffic-management-plans.html">traffic management design</a> and hold Traffic Management Designer (TMD) Category 1, 2 &amp; 3, so we know how a traffic guidance scheme is drawn and how it works on the road. As a team, we have 15+ years on road and rail projects. Our project experience includes North East Link, the West Gate Tunnel, Metro Tunnel early works and Level Crossing Removal Package 2.</p>
                 </div>
                 <aside class="service-aside" aria-label="Quote and credentials">
@@ -253,7 +253,7 @@
             </div>
             <div class="service-content-block">
                 <h2>DTP sign-off for traffic management audits</h2>
-                <p>For road safety audits commissioned from 19 December 2025 on projects on, or connecting to, DTP roads, DTP has added a review and sign-off step. It covers DTP's own projects, delivery agencies and third parties such as developers (<a href="https://content.vic.gov.au/sites/default/files/2025-12/Road-Safety-Audit-Policy-2011-Amendment-1-Review-and-Signoff-Procedure-rev1.pdf" target="_blank" rel="noopener">DTP policy amendment</a>).</p>
+                <p>For road safety audits commissioned from 19 December 2025 on projects on, or interfacing with, DTP roads, DTP has added a review and sign-off step. It covers DTP's own projects, delivery agencies and third parties such as developers (<a href="https://content.vic.gov.au/sites/default/files/2025-12/Road-Safety-Audit-Policy-2011-Amendment-1-Review-and-Signoff-Procedure-rev1.pdf" target="_blank" rel="noopener">DTP policy amendment</a>).</p>
                 <ul class="bullets">
                     <li>Every completed audit report goes to DTP with the project team's responses, even when every finding is accepted</li>
                     <li>If a finding, its risk rating or the recommended treatment isn't fully accepted, the response must be signed off</li>
@@ -283,7 +283,7 @@
                 </ol>
             </div>
             <div class="service-content-block">
-                <h2>What we need from you</h2>
+                <h2 id="what-we-need">What we need from you</h2>
                 <p>Send what you have. We'll tell you if anything is missing.</p>
                 <ul class="bullets">
                     <li>The TMP and TGS, including staging drawings</li>
@@ -292,6 +292,7 @@
                     <li>Any earlier audit reports for the site</li>
                     <li>A site contact for the day of the inspection</li>
                 </ul>
+                <p class="turnaround"><strong>Typical turnaround:</strong> usually a few business days after the inspection. Anything critical is raised on site straight away.</p>
             </div>
             <div class="cta-band">
                 <div>
@@ -378,7 +379,7 @@
         <div class="container">
             <div class="section-header">
                 <h2>Get a free quote</h2>
-                <p>Contact us for your temporary traffic management road safety audit.</p>
+                <p>Send the TMP, TGS and your shift dates, and we&rsquo;ll quote a fixed fee. See <a href="#what-we-need">what we need from you</a>.</p>
             </div>
 
             <div class="contact-layout">
@@ -451,8 +452,12 @@
                             <div class="form-group">
                                 <label class="form-label" for="drawings_link">Link to drawings or plans (optional)</label>
                                 <input type="text" id="drawings_link" name="drawings_link" class="form-input" inputmode="url" autocomplete="off" aria-describedby="drawings-hint" placeholder="Google Drive, Dropbox or similar">
-                                <p class="form-hint" id="drawings-hint">Prefer email? Send plans directly to <a href="mailto:info@freshengineering.com.au">info@freshengineering.com.au</a>.</p>
+                                <p class="form-hint" id="drawings-hint">Include any council or DTP letter. Prefer email? Send plans directly to <a href="mailto:info@freshengineering.com.au">info@freshengineering.com.au</a>.</p>
                             </div>
+                        </div>
+                        <div class="form-group form-check">
+                            <input type="checkbox" id="council_rfi" name="council_rfi" value="Yes">
+                            <label for="council_rfi">I&rsquo;ve received a council or DTP request for further information</label>
                         </div>
                         <div class="form-group">
                             <label class="form-label" for="message">Message</label>
@@ -526,7 +531,7 @@
         <a href="#contact" class="mobile-cta-quote">Get a quote</a>
     </nav>
 
-    <script src="script.js?v=10"></script>
+    <script src="script.js?v=12"></script>
 </body>
 
 </html>

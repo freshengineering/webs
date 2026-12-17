@@ -92,9 +92,17 @@ select:focus-visible,
 textarea:focus-visible,
 summary:focus-visible,
 [tabindex]:focus-visible {
-    outline: 3px solid var(--cyan);
+    outline: 3px solid var(--cyan-text);
     outline-offset: 3px;
     border-radius: 2px;
+}
+
+footer :focus-visible,
+.about-section :focus-visible,
+.aside-quote :focus-visible,
+.service-content-block.is-band :focus-visible,
+.cta-band :focus-visible {
+    outline-color: var(--cyan);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -1083,7 +1091,7 @@ header {
     padding: 0.7rem 0;
     background: transparent;
     border: 0;
-    border-bottom: 1px solid #94a3b8;
+    border-bottom: 1px solid #64748b;
     border-radius: 0;
     color: var(--ink);
     font-family: var(--font-main);
@@ -1115,7 +1123,7 @@ select.form-input {
 /* Keep keyboard focus clearly visible on the enquiry form (WCAG 2.4.7) */
 .form-input:focus-visible,
 .form-textarea:focus-visible {
-    outline: 3px solid var(--cyan);
+    outline: 3px solid var(--cyan-text);
     outline-offset: 2px;
 }
 
@@ -1912,12 +1920,15 @@ details.faq-item summary:hover h3 {
         border-bottom: 1px solid var(--rule);
         box-shadow: 0 16px 32px rgba(11, 20, 38, 0.08);
         clip-path: inset(0 0 100% 0);
-        transition: clip-path 0.35s ease;
+        visibility: hidden;
+        transition: clip-path 0.35s ease, visibility 0s linear 0.35s;
         pointer-events: none;
     }
 
     .nav-links.active {
         clip-path: inset(0 0 -40px 0);
+        visibility: visible;
+        transition: clip-path 0.35s ease;
         pointer-events: all;
     }
 
@@ -2140,4 +2151,94 @@ details.faq-item summary:hover h3 {
 .about-text p.guide-byline {
     font-size: 0.9rem;
     color: var(--slate);
+}
+
+/* Long addresses wrap on small screens; spacing after step lists */
+.break-anywhere { overflow-wrap: anywhere; }
+.stage-list { margin-bottom: 1.75rem; }
+
+/* Buttons inside legal and error pages keep button colours */
+.legal-content a.btn-primary {
+    color: var(--ink);
+    text-decoration: none;
+}
+.legal-content a.btn-primary:hover { color: var(--white); }
+
+/* Form status is focused programmatically; no outline box needed */
+.form-status:focus { outline: none; }
+
+/* Start here helper (homepage services) */
+.start-here {
+    margin: 0 0 3.5rem;
+    padding: clamp(1.25rem, 3vw, 2rem);
+    background: var(--white);
+    border: 1px solid var(--rule);
+    border-left: 3px solid var(--cyan);
+}
+.start-here-title {
+    margin: 0 0 1rem;
+    font-size: clamp(1.15rem, 2vw, 1.35rem);
+    font-weight: 600;
+    color: var(--ink);
+}
+.start-here-list { list-style: none; margin: 0; padding: 0; }
+.start-here-list li + li { border-top: 1px solid var(--rule-soft); }
+.start-here-list a {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 0.5rem 1.5rem;
+    padding: 0.85rem 0;
+    color: var(--slate);
+    text-decoration: none;
+}
+.start-here-list .start-answer {
+    flex: none;
+    color: var(--cyan-text);
+    font-weight: 600;
+    white-space: nowrap;
+}
+.start-here-list .start-answer { display: inline-flex; align-items: center; gap: 0.6rem; }
+.start-here-list .start-answer::after {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border-top: var(--bracket) solid currentColor;
+    border-right: var(--bracket) solid currentColor;
+    transform: rotate(45deg);
+}
+.start-here-list a:hover .start-ask { color: var(--ink); }
+.start-here-list a:hover .start-answer { text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 640px) {
+    .start-here-list a { flex-direction: column; }
+    .start-here-list .start-answer { white-space: normal; }
+}
+
+/* Council letter checkbox */
+.form-check {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+}
+.form-check input {
+    flex: none;
+    width: 22px;
+    height: 22px;
+    margin: 0.1rem 0 0;
+    accent-color: var(--ink);
+}
+.form-check label {
+    font-size: 0.95rem;
+    line-height: 1.45;
+    color: var(--ink);
+    cursor: pointer;
+}
+
+/* Typical turnaround note */
+.turnaround {
+    margin-top: 1.25rem;
+    padding: 0.8rem 1rem;
+    border-left: 3px solid var(--cyan);
+    background: rgba(6, 182, 212, 0.07);
+    color: var(--ink);
 }

@@ -111,7 +111,7 @@
       "name": "How do I check a road safety auditor in Victoria is accredited?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Search the Victorian Road Safety Auditors Register, which anyone can search. Our auditors are on the register."
+        "text": "Search the Victorian Road Safety Auditors Register, which is publicly searchable. Our auditors are listed on it."
       }
     },
     {
@@ -168,7 +168,7 @@
 
     <!-- Styles -->
     <link rel="preload" as="image" href="/images/project-barwon.webp" type="image/webp" fetchpriority="high">
-    <link rel="stylesheet" href="styles.css?v=30">
+    <link rel="stylesheet" href="styles.css?v=32">
     <link rel="preload" href="/fonts/jost-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="icon" href="favicon.ico" sizes="any">
     <link rel="icon" type="image/png" href="favicon.png">
@@ -185,7 +185,7 @@
             <a href="/" class="logo-link">
                 <img src="fresh-logo.png" alt="Fresh Engineering" class="logo-img" width="391" height="220">
             </a>
-            <nav class="nav-links">
+            <nav class="nav-links" id="site-nav" aria-label="Main">
                 <a href="/#services">Services</a>
                 <a href="/#projects">Projects</a>
                 <a href="/#guides">Guides</a>
@@ -197,7 +197,7 @@
                 <span class="header-phone-text">0492 930 492</span>
             </a>
             <a href="#contact" class="header-quote">Get a quote</a>
-            <button class="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+            <button class="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="site-nav">
                 <span></span>
                 <span></span>
                 <span></span>
@@ -331,6 +331,7 @@
                     <li>The traffic management plan (TMP) or traffic guidance scheme (TGS), for roadworks audits</li>
                 </ul>
                 <p>Send us the scope and we'll quote a fixed fee and timing. To see what drives the price, read <a href="road-safety-audit-cost.html">how much a road safety audit costs</a>.</p>
+                <p class="turnaround"><strong>Typical turnaround:</strong> it depends on the stage and size of the project. We&rsquo;ll confirm timing with your quote.</p>
             </div>
             <div class="guide-cards">
                 <a href="when-do-you-need-a-road-safety-audit.html" class="guide-card"><span class="guide-card-label">Guide</span><span class="guide-card-title">When do you need a road safety audit?</span><span class="guide-card-desc">Requirements, stages and timing in Victoria</span></a>
@@ -358,7 +359,7 @@
                     </details>
                     <details class="faq-item">
                         <summary><h3>How do I check a road safety auditor in Victoria is accredited?</h3></summary>
-                        <p>Search the <a href="https://vicdtp-rsa.austroads.gov.au/" target="_blank" rel="noopener noreferrer">Victorian Road Safety Auditors Register</a>, which anyone can search. Our auditors are on the register.</p>
+                        <p>Search the <a href="https://vicdtp-rsa.austroads.gov.au/" target="_blank" rel="noopener noreferrer">Victorian Road Safety Auditors Register</a>, which is publicly searchable. Our auditors are listed on it.</p>
                     </details>
                     <details class="faq-item">
                         <summary><h3>What's the difference between a Road Safety Auditor and a Senior Road Safety Auditor?</h3></summary>
@@ -439,7 +440,7 @@
         <div class="container">
             <div class="section-header">
                 <h2>Get a free quote</h2>
-                <p>Contact us for your road safety audit requirements.</p>
+                <p>Send the drawings and the audit stage, and we&rsquo;ll confirm the scope and a fixed fee. See <a href="#what-we-need">what we need from you</a>.</p>
             </div>
 
             <div class="contact-layout">
@@ -538,8 +539,12 @@
                             <div class="form-group">
                                 <label class="form-label" for="drawings_link">Link to drawings or plans (optional)</label>
                                 <input type="text" id="drawings_link" name="drawings_link" class="form-input" inputmode="url" autocomplete="off" aria-describedby="drawings-hint" placeholder="Google Drive, Dropbox or similar">
-                                <p class="form-hint" id="drawings-hint">Prefer email? Send plans directly to <a href="mailto:info@freshengineering.com.au">info@freshengineering.com.au</a>.</p>
+                                <p class="form-hint" id="drawings-hint">Include any council or DTP letter. Prefer email? Send plans directly to <a href="mailto:info@freshengineering.com.au">info@freshengineering.com.au</a>.</p>
                             </div>
+                        </div>
+                        <div class="form-group form-check">
+                            <input type="checkbox" id="council_rfi" name="council_rfi" value="Yes">
+                            <label for="council_rfi">I&rsquo;ve received a council or DTP request for further information</label>
                         </div>
                         <div class="form-group">
                             <label class="form-label" for="message">Message</label>
@@ -613,7 +618,7 @@
         <a href="#contact" class="mobile-cta-quote">Get a quote</a>
     </nav>
 
-    <script src="script.js?v=10"></script>
+    <script src="script.js?v=12"></script>
 </body>
 
 </html>

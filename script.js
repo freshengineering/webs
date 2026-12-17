@@ -12,6 +12,11 @@ document.addEventListener('DOMContentLoaded', () => {
             // Animate hamburger to X
             const spans = mobileBtn.querySelectorAll('span');
             spans.forEach(span => span.classList.toggle('active'));
+            // Move keyboard focus into the menu when it opens
+            if (navLinks.classList.contains('active')) {
+                const first = navLinks.querySelector('a');
+                if (first) first.focus({ preventScroll: true });
+            }
         });
     }
 
@@ -33,8 +38,18 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Close mobile menu on Escape or click outside the nav
     document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape') closeMobileMenu();
+        if (e.key === 'Escape' && navLinks && navLinks.classList.contains('active')) {
+            closeMobileMenu();
+            if (mobileBtn) mobileBtn.focus();
+        }
     });
+    // Close the menu when keyboard focus moves out of the header
+    const header = document.querySelector('header');
+    if (header) {
+        header.addEventListener('focusout', (e) => {
+            if (e.relatedTarget && !header.contains(e.relatedTarget)) closeMobileMenu();
+        });
+    }
     document.addEventListener('click', (e) => {
         if (navLinks && navLinks.classList.contains('active') &&
             !navLinks.contains(e.target) && mobileBtn && !mobileBtn.contains(e.target)) {
@@ -42,7 +57,6 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 
-    // Intersection Observer for Fade-in Animations
     // Analytics: count enquiries (form sends, phone taps, email taps) in GA4
     const track = (name, params) => {
         if (typeof window.gtag === 'function') window.gtag('event', name, params);
@@ -98,6 +112,11 @@ document.addEventListener('DOMContentLoaded', () => {
                 status.textContent = msg;
                 status.classList.remove('is-success', 'is-error');
                 status.classList.add(ok ? 'is-success' : 'is-error');
+                // Errors interrupt screen readers; bring the message into view either way
+                status.setAttribute('role', ok ? 'status' : 'alert');
+                status.setAttribute('tabindex', '-1');
+                status.focus({ preventScroll: true });
+                status.scrollIntoView({ block: 'center' });
             };
 
             // Disable button and show loading state
@@ -117,7 +136,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 });
 
                 if (response.ok) {
-                    setStatus('Thanks, your message has been sent. We’ll get back to you soon.', true);
+                    setStatus('Thanks, your message has been sent. We’ll get back to you within 2 business days.', true);
                     const field = (n) => {
                         const el = form.querySelector('[name="' + n + '"]');
                         return el && el.value ? el.value : undefined;
@@ -128,11 +147,13 @@ document.addEventListener('DOMContentLoaded', () => {
                         service: field('service'),
                         audit_stage: field('audit_stage'),
                         road_authority: field('road_authority'),
+                        council_rfi: (form.querySelector('[name="council_rfi"]') || {}).checked ? 'yes' : 'no',
                         page_path: location.pathname
                     });
                     form.reset();
                 } else {
-                    const data = await response.json();
+                    let data = null;
+                    try { data = await response.json(); } catch (err) { data = null; }
                     const msg = (data && data.errors)
                         ? data.errors.map(error => error.message).join(', ')
                         : 'Something went wrong. Please email info@freshengineering.com.au or call 0492 930 492.';

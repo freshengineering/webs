@@ -131,7 +131,7 @@
 
     <!-- Styles -->
     <link rel="preload" as="image" href="/images/project-pw2pa.webp" type="image/webp" fetchpriority="high">
-    <link rel="stylesheet" href="styles.css?v=30">
+    <link rel="stylesheet" href="styles.css?v=32">
     <link rel="preload" href="/fonts/jost-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="icon" href="favicon.ico" sizes="any">
     <link rel="icon" type="image/png" href="favicon.png">
@@ -148,7 +148,7 @@
             <a href="/" class="logo-link">
                 <img src="fresh-logo.png" alt="Fresh Engineering" class="logo-img" width="391" height="220">
             </a>
-            <nav class="nav-links">
+            <nav class="nav-links" id="site-nav" aria-label="Main">
                 <a href="/#services">Services</a>
                 <a href="/#projects">Projects</a>
                 <a href="/#guides">Guides</a>
@@ -160,7 +160,7 @@
                 <span class="header-phone-text">0492 930 492</span>
             </a>
             <a href="#contact" class="header-quote">Get a quote</a>
-            <button class="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+            <button class="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="site-nav">
                 <span></span>
                 <span></span>
                 <span></span>
@@ -263,10 +263,10 @@
             <div class="service-content-block">
                 <h2>Traffic as well as parking</h2>
                 <p>A larger centre can also change traffic at the access and nearby intersections. If council asks for a <a href="traffic-impact-assessments.html">traffic impact assessment</a>, we combine traffic and parking into one report.</p>
-                <p>The planning scheme treats childcare as a type of education centre. So where a new centre involves building or works, council also refers the application to DTP under Clause 66.02-11, and the report needs to suit DTP as well.</p>
+                <p>The planning scheme treats childcare as a type of education centre. So where a new centre involves building or works, council also refers the application to the Head, Transport for Victoria (part of DTP) under Clause 66.02-11, and the report needs to suit DTP as well.</p>
             </div>
             <div class="service-content-block">
-                <h2>What we need from you</h2>
+                <h2 id="what-we-need">What we need from you</h2>
                 <p>Send what you have. We'll tell you if anything is missing.</p>
                 <ul class="bullets">
                     <li>Site address</li>
@@ -276,6 +276,7 @@
                     <li>Details of the current use and its parking, for an existing building</li>
                     <li>Any council correspondence, such as pre-application advice or a request for further information</li>
                 </ul>
+                <p class="turnaround"><strong>Typical turnaround:</strong> usually one to two weeks once plans and the brief are confirmed, longer where surveys are needed.</p>
             </div>
             <div class="cta-band">
                 <div>
@@ -362,7 +363,7 @@
         <div class="container">
             <div class="section-header">
                 <h2>Get a free quote</h2>
-                <p>Contact us for your car parking assessment requirements.</p>
+                <p>Send the plans, child numbers and staff numbers, and we&rsquo;ll quote a fixed fee. See <a href="#what-we-need">what we need from you</a>.</p>
             </div>
 
             <div class="contact-layout">
@@ -435,8 +436,12 @@
                             <div class="form-group">
                                 <label class="form-label" for="drawings_link">Link to drawings or plans (optional)</label>
                                 <input type="text" id="drawings_link" name="drawings_link" class="form-input" inputmode="url" autocomplete="off" aria-describedby="drawings-hint" placeholder="Google Drive, Dropbox or similar">
-                                <p class="form-hint" id="drawings-hint">Prefer email? Send plans directly to <a href="mailto:info@freshengineering.com.au">info@freshengineering.com.au</a>.</p>
+                                <p class="form-hint" id="drawings-hint">Include any council or DTP letter. Prefer email? Send plans directly to <a href="mailto:info@freshengineering.com.au">info@freshengineering.com.au</a>.</p>
                             </div>
+                        </div>
+                        <div class="form-group form-check">
+                            <input type="checkbox" id="council_rfi" name="council_rfi" value="Yes">
+                            <label for="council_rfi">I&rsquo;ve received a council or DTP request for further information</label>
                         </div>
                         <div class="form-group">
                             <label class="form-label" for="message">Message</label>
@@ -510,7 +515,7 @@
         <a href="#contact" class="mobile-cta-quote">Get a quote</a>
     </nav>
 
-    <script src="script.js?v=10"></script>
+    <script src="script.js?v=12"></script>
 </body>
 
 </html>
