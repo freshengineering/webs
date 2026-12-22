@@ -140,8 +140,9 @@
     </script>
 
     <!-- Styles -->
-    <link rel="preload" as="image" href="/images/project-pw2pa.webp" type="image/webp" fetchpriority="high">
-    <link rel="stylesheet" href="styles.css?v=33">
+    <link rel="preload" as="image" href="/images/project-pw2pa.webp" type="image/webp" media="(max-width: 600px)" fetchpriority="high">
+    <link rel="preload" as="image" href="/images/project-pw2pa-wide.webp" type="image/webp" media="(min-width: 601px)" fetchpriority="high">
+    <link rel="stylesheet" href="styles.css?v=34">
     <link rel="preload" href="/fonts/jost-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="icon" href="favicon.ico" sizes="any">
     <link rel="icon" type="image/png" href="favicon.png">
@@ -195,7 +196,7 @@
     <main id="main-content">
 
     <!-- Page Hero -->
-    <section class="page-hero" style="--hero-img: url('/images/project-pw2pa.webp')">
+    <section class="page-hero" style="--hero-img: url('/images/project-pw2pa.webp'); --hero-img-wide: url('/images/project-pw2pa-wide.webp')">
         <div class="container page-hero-content">
             <h1>Traffic management compliance audits in Melbourne &amp; Victoria</h1>
             <p class="page-hero-tagline">Independent checks of traffic management on site</p>

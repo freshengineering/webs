@@ -1301,6 +1301,14 @@ footer {
 .page-hero {
     padding: calc(var(--header-h) + clamp(40px, 6vw, 88px)) 0 0;
     background: var(--paper);
+    --hero-photo: var(--hero-img);
+}
+
+/* Larger crop of the same photo for anything wider than a phone */
+@media (min-width: 601px) {
+    .page-hero {
+        --hero-photo: var(--hero-img-wide, var(--hero-img));
+    }
 }
 
 .page-hero h1 {
@@ -1329,7 +1337,7 @@ footer {
         linear-gradient(var(--ink), var(--ink)) left top / var(--bracket) var(--br-y) no-repeat,
         linear-gradient(var(--ink), var(--ink)) right bottom / var(--br-x) var(--bracket) no-repeat,
         linear-gradient(var(--ink), var(--ink)) right bottom / var(--bracket) var(--br-y) no-repeat,
-        var(--hero-img, linear-gradient(120deg, var(--navy), #13294b)) center / cover no-repeat content-box,
+        var(--hero-photo, linear-gradient(120deg, var(--navy), #13294b)) center / cover no-repeat content-box,
         linear-gradient(var(--rule-soft), var(--rule-soft)) content-box;
 }
 
