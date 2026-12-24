@@ -279,6 +279,7 @@ header {
     z-index: 100;
     background: rgba(255, 255, 255, 0.97);
     border-bottom: 1px solid var(--rule-soft);
+    -webkit-backdrop-filter: saturate(1.4) blur(8px);
     backdrop-filter: saturate(1.4) blur(8px);
 }
 
@@ -1144,6 +1145,23 @@ select.form-input {
 .contact-form .btn-primary:hover {
     background: var(--cyan);
     border-color: var(--cyan);
+    color: var(--ink);
+}
+
+.form-privacy {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: var(--slate);
+}
+
+.form-privacy a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.form-privacy a:hover {
     color: var(--ink);
 }
 
@@ -2312,6 +2330,7 @@ details.faq-item summary:hover h3 {
 @media (max-width: 56.25em) {
     .nav-links {
         max-height: calc(100vh - var(--header-h));
+        max-height: calc(100dvh - var(--header-h));
         overflow-y: auto;
     }
     .nav-group-btn {

@@ -1,0 +1,3 @@
+# GitHub Pages skips folders that start with a dot. This publishes /.well-known/security.txt.
+include:
+  - ".well-known"
