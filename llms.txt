@@ -6,7 +6,6 @@ Fresh Engineering Pty Ltd (ABN 63 673 624 863, ACN 673 624 863) is a Victorian t
 
 ## Credentials and Standards
 - DTP accredited road safety auditors across feasibility, preliminary design, detailed design, pre-opening, post-opening, existing roads and roadworks (TTM)
-- DTP prequalified for road safety audits
 - DTP accredited for traffic management design
 - ASHTAS certified
 - Grounded in AGTTM, DTP requirements, WorkSafe Victoria obligations and Victorian planning scheme parking controls (Clause 52.06 and Amendment VC277)
@@ -21,6 +20,7 @@ Fresh Engineering Pty Ltd (ABN 63 673 624 863, ACN 673 624 863) is a Victorian t
 
 ## Core Services
 - [Traffic Management Plans](https://www.freshengineering.com.au/traffic-management-plans.html): AGTTM-compliant TMPs and Traffic Guidance Schemes for roadworks across Victoria
+- [Construction Traffic Management Plans](https://www.freshengineering.com.au/construction-traffic-management-plans.html): CTMPs and CTIAs for builders and developers meeting council permit conditions
 - [Road Safety Audits](https://www.freshengineering.com.au/road-safety-audits.html): Independent road safety audits by DTP accredited auditors across feasibility, preliminary design, detailed design, pre-opening, post-opening, existing roads and roadworks (TTM)
 - [Temporary Traffic Management Road Safety Audits](https://www.freshengineering.com.au/temporary-traffic-management-road-safety-audits.html): Independent audits of roadworks TTM setups and staging plans
 - [Traffic Impact Assessments](https://www.freshengineering.com.au/traffic-impact-assessments.html): Traffic and transport impact assessments for Victorian planning permits and developments

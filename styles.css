@@ -2359,3 +2359,65 @@ details.faq-item summary:hover h3 {
 
 /* Larger footer tap targets */
 .footer-links a { display: inline-block; padding: 3px 0; }
+
+/* Buttons inside body copy keep their button style */
+.service-content-block p a.btn-primary,
+.service-content-block p a.btn-primary:hover {
+    color: var(--ink);
+    text-decoration: none;
+}
+
+/* Data tables */
+.table-wrap {
+    margin-top: 1.5rem;
+    overflow-x: auto;
+}
+
+.table-wrap + p {
+    margin-top: 1.5rem;
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 1.02rem;
+    line-height: 1.5;
+    text-align: left;
+}
+
+.data-table caption {
+    padding-bottom: 0.75rem;
+    color: var(--slate);
+    font-size: 0.95rem;
+    text-align: left;
+}
+
+.data-table th,
+.data-table td {
+    padding: 0.85rem 1.25rem 0.85rem 0;
+    border-bottom: 1px solid var(--rule);
+    vertical-align: top;
+}
+
+.data-table th {
+    color: var(--ink);
+    font-weight: 600;
+}
+
+.data-table td {
+    color: var(--slate);
+}
+
+.data-table thead th {
+    border-bottom: 2px solid var(--ink);
+}
+
+@media (max-width: 640px) {
+    .data-table {
+        font-size: 0.95rem;
+    }
+    .data-table th,
+    .data-table td {
+        padding-right: 0.75rem;
+    }
+}

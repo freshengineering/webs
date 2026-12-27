@@ -137,7 +137,7 @@
     <!-- Styles -->
     <link rel="preload" as="image" href="/images/project-mtew.webp" type="image/webp" media="(max-width: 600px)" fetchpriority="high">
     <link rel="preload" as="image" href="/images/project-mtew-wide.webp" type="image/webp" media="(min-width: 601px)" fetchpriority="high">
-    <link rel="stylesheet" href="styles.css?v=36">
+    <link rel="stylesheet" href="styles.css?v=37">
     <link rel="preload" href="/fonts/jost-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="icon" href="favicon.ico" sizes="any">
     <link rel="icon" type="image/png" href="favicon.png">
@@ -237,12 +237,18 @@
             <div class="service-content-block">
                 <h2>How Clause 52.06 sets medical centre parking</h2>
                 <p>Clause 52.06 is the part of every Victorian planning scheme that sets how many car parking spaces a use needs. For a medical centre, the number is based on leasable floor area: the floor space of the clinic itself, not shared areas such as malls or public toilets. A veterinary centre uses the same rate. Since Amendment VC277, it also depends on the site's parking category:</p>
-                <ul class="bullets">
-                    <li>Category 1: 5 spaces to each 100 square metres of leasable floor area</li>
-                    <li>Category 2: 3.5 spaces to each 100 square metres</li>
-                    <li>Category 3: no minimum, and a maximum of 5 spaces to each 100 square metres</li>
-                    <li>Category 4: a maximum of 5 spaces to each 100 square metres</li>
-                </ul>
+                <div class="table-wrap" role="region" aria-label="Medical and vet clinic parking rates in Victoria under Clause 52.06" tabindex="0">
+                    <table class="data-table">
+                        <caption>Medical and vet clinic parking rates in Victoria under Clause 52.06</caption>
+                        <thead><tr><th scope="col">Parking category</th><th scope="col">Spaces to each 100 m&sup2; of leasable floor area</th><th scope="col">Example: 200 m&sup2; clinic</th></tr></thead>
+                        <tbody>
+                            <tr><th scope="row">Category 1</th><td>At least 5</td><td>10 spaces</td></tr>
+                            <tr><th scope="row">Category 2</th><td>At least 3.5</td><td>7 spaces</td></tr>
+                            <tr><th scope="row">Category 3</th><td>No minimum, maximum of 5</td><td>0 to 10 spaces</td></tr>
+                            <tr><th scope="row">Category 4</th><td>No minimum, maximum of 5</td><td>0 to 10 spaces</td></tr>
+                        </tbody>
+                    </table>
+                </div>
                 <p>To find your site's category, look up the address in <a href="https://mapshare.vic.gov.au/vicplan/">VicPlan</a>, the state government's free planning map, and turn on the Car Parking Requirement layer. Category 1 asks for the most parking, usually where public transport is limited. Category 4 asks for the least, usually near frequent train, tram or bus services.</p>
                 <p>The rate follows floor area, but demand follows how many practitioners consult at once and how long appointments run. A small practice in a large tenancy may need fewer spaces than the rate suggests, and a busy one in a small tenancy may need more. A demand assessment tests which applies.</p>
                 <p>A Parking Overlay can set a different rate, so we check the planning scheme for the site first. Our guide explains <a href="car-parking-reduction-victoria.html">the VC277 parking categories</a> and when you need a permit to reduce parking.</p>
